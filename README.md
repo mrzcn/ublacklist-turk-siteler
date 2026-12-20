@@ -20,4 +20,4 @@ Bu liste filtreleme tercihidir ve kapsamlı olduğu iddiasında değildir. Liste
 
 ## Lisans
 
-Depoda bir lisans dosyası bulunmuyor. Listeyi yeniden kullanma ve dağıtma izni belirtilmemiştir.
+Bu liste [CC0 1.0](LICENSE) ile kamu malına bırakılmıştır: izin almadan ve kaynak göstermeden kopyalayabilir, değiştirebilir ve dağıtabilirsiniz.
